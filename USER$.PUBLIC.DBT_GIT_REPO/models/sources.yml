@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: dbt_sch
+    database: DBT_DB
+    schema: DBT_SCH
+    tables:
+      - name: test_tbl

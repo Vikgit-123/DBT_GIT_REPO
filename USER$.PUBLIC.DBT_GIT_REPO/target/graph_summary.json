@@ -1,0 +1,1 @@
+{"_invocation_id": "1b742e2b-8d9e-4185-9ded-4f10bcc7fb07", "linked": {"0": {"name": "source.dbt_git_repo.dbt_sch.test_tbl", "type": "source", "succ": [1]}, "1": {"name": "model.dbt_git_repo.my_first_model", "type": "model"}}}

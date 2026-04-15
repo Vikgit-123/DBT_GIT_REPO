@@ -1,0 +1,9 @@
+name: 'dbt_git_repo'
+version: '1.0.0'
+profile: 'default'
+
+model-paths: ["models"]
+
+models:
+  dbt_git_repo:
+    +materialized: view

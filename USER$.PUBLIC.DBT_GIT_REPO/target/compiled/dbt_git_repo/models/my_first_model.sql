@@ -1,0 +1,3 @@
+SELECT
+    ID
+FROM DBT_DB.DBT_SCH.test_tbl

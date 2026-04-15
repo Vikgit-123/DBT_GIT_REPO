@@ -1,0 +1,351 @@
+
+
+============================== 08:53:16.486381 | 61d4ab7a-f645-4d5c-8162-c67236861ed5 ==============================
+[0m08:53:16.486381 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m08:53:16.487328 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'debug': 'False', 'log_path': '/tmp/dbt/logs', 'version_check': 'True', 'profiles_dir': '/tmp/dbt/', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'log_format': 'default', 'static_parser': 'True', 'invocation_command': 'dbt ', 'introspect': 'True', 'target_path': '/tmp/dbt/target/', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'False'}
+[0m08:53:16.769369 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m08:53:17.192799 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m08:53:17.194183 [info ] [Dummy-1   ]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m08:53:18.539747 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m08:53:18.541769 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m08:53:18.573634 [info ] [Dummy-1   ]: Found 1 model, 1 source, 474 macros
+[0m08:53:18.575865 [info ] [Dummy-1   ]: 
+[0m08:53:18.576472 [info ] [Dummy-1   ]: Concurrency: 4 threads (target='dev')
+[0m08:53:18.576916 [info ] [Dummy-1   ]: 
+[0m08:53:18.577677 [debug] [Dummy-1   ]: Acquiring new snowflake connection 'master'
+[0m08:53:18.579523 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DBT_DB_DBT_SCH'
+[0m08:53:18.666262 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_DBT_SCH"
+[0m08:53:18.666853 [debug] [ThreadPool]: On list_DBT_DB_DBT_SCH: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "connection_name": "list_DBT_DB_DBT_SCH"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m08:53:18.667312 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m08:53:18.921558 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.254 seconds
+[0m08:53:18.926217 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_DBT_SCH"
+[0m08:53:18.926761 [debug] [ThreadPool]: On list_DBT_DB_DBT_SCH: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "connection_name": "list_DBT_DB_DBT_SCH"} */
+show objects in DBT_DB.DBT_SCH
+    limit 10000
+    
+;
+[0m08:53:18.981227 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.054 seconds
+[0m08:53:18.983489 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_DBT_SCH"
+[0m08:53:18.984035 [debug] [ThreadPool]: On list_DBT_DB_DBT_SCH: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "connection_name": "list_DBT_DB_DBT_SCH"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m08:53:19.023370 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.039 seconds
+[0m08:53:19.031440 [debug] [Thread-2 (]: Began running node model.dbt_git_repo.my_first_model
+[0m08:53:19.032233 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_DBT_DB_DBT_SCH, now model.dbt_git_repo.my_first_model)
+[0m08:53:19.032772 [debug] [Thread-2 (]: Began compiling node model.dbt_git_repo.my_first_model
+[0m08:53:19.041789 [debug] [Thread-2 (]: Writing injected SQL for node "model.dbt_git_repo.my_first_model"
+[0m08:53:19.042647 [debug] [Thread-2 (]: Began executing node model.dbt_git_repo.my_first_model
+[0m08:53:19.043480 [debug] [Thread-2 (]: Finished running node model.dbt_git_repo.my_first_model
+[0m08:53:19.045720 [debug] [Dummy-1   ]: Connection 'master' was properly closed.
+[0m08:53:19.046223 [debug] [Dummy-1   ]: Connection 'model.dbt_git_repo.my_first_model' was properly closed.
+[0m08:53:19.047000 [debug] [Dummy-1   ]: Command end result
+[0m08:53:19.068573 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m08:53:19.070514 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m08:53:19.077282 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m08:53:19.079113 [debug] [Dummy-1   ]: Resource report: {"command_name": "compile", "command_success": true, "command_wall_clock_time": 2.6685295, "process_in_blocks": "0", "process_kernel_time": 0.79, "process_mem_max_rss": "517192", "process_out_blocks": "0", "process_user_time": 4.83}
+[0m08:53:19.079813 [debug] [Dummy-1   ]: Command `cli compile` succeeded at 08:53:19.079537 after 2.67 seconds
+[0m08:53:19.080357 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 08:54:06.570402 | 4b7d9d87-4a1f-4444-9089-8b18f9c6239c ==============================
+[0m08:54:06.570402 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m08:54:06.571357 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'version_check': 'True', 'log_path': '/tmp/dbt/logs', 'profiles_dir': '/tmp/dbt/', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'introspect': 'True', 'log_format': 'default', 'target_path': '/tmp/dbt/target/', 'invocation_command': 'dbt ', 'send_anonymous_usage_stats': 'False'}
+[0m08:54:06.853283 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m08:54:07.273142 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m08:54:07.444005 [debug] [Dummy-1   ]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m08:54:07.444582 [debug] [Dummy-1   ]: Partial parsing enabled, no changes found, skipping parsing
+[0m08:54:07.618320 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m08:54:07.620386 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m08:54:07.660659 [info ] [Dummy-1   ]: Found 1 model, 1 source, 474 macros
+[0m08:54:07.662640 [info ] [Dummy-1   ]: 
+[0m08:54:07.663189 [info ] [Dummy-1   ]: Concurrency: 4 threads (target='dev')
+[0m08:54:07.663631 [info ] [Dummy-1   ]: 
+[0m08:54:07.664383 [debug] [Dummy-1   ]: Acquiring new snowflake connection 'master'
+[0m08:54:07.666023 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DBT_DB'
+[0m08:54:07.750283 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB"
+[0m08:54:07.750849 [debug] [ThreadPool]: On list_DBT_DB: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "connection_name": "list_DBT_DB"} */
+show terse schemas in database DBT_DB
+    limit 10000
+[0m08:54:07.751280 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m08:54:08.003838 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.252 seconds
+[0m08:54:08.007447 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DBT_DB_DBT_SCH'
+[0m08:54:08.020728 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_DBT_SCH"
+[0m08:54:08.021341 [debug] [ThreadPool]: On list_DBT_DB_DBT_SCH: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "connection_name": "list_DBT_DB_DBT_SCH"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m08:54:08.021821 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m08:54:08.299037 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.277 seconds
+[0m08:54:08.303613 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_DBT_SCH"
+[0m08:54:08.304186 [debug] [ThreadPool]: On list_DBT_DB_DBT_SCH: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "connection_name": "list_DBT_DB_DBT_SCH"} */
+show objects in DBT_DB.DBT_SCH
+    limit 10000
+    
+;
+[0m08:54:08.353947 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.049 seconds
+[0m08:54:08.356025 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_DBT_SCH"
+[0m08:54:08.356514 [debug] [ThreadPool]: On list_DBT_DB_DBT_SCH: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "connection_name": "list_DBT_DB_DBT_SCH"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m08:54:08.402542 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.045 seconds
+[0m08:54:08.411472 [debug] [Thread-2 (]: Began running node model.dbt_git_repo.my_first_model
+[0m08:54:08.412326 [info ] [Thread-2 (]: 1 of 1 START sql view model DBT_SCH.my_first_model ............................. [RUN]
+[0m08:54:08.413037 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_DBT_DB_DBT_SCH, now model.dbt_git_repo.my_first_model)
+[0m08:54:08.413569 [debug] [Thread-2 (]: Began compiling node model.dbt_git_repo.my_first_model
+[0m08:54:08.422440 [debug] [Thread-2 (]: Writing injected SQL for node "model.dbt_git_repo.my_first_model"
+[0m08:54:08.423248 [debug] [Thread-2 (]: Began executing node model.dbt_git_repo.my_first_model
+[0m08:54:08.462765 [debug] [Thread-2 (]: Writing runtime sql for node "model.dbt_git_repo.my_first_model"
+[0m08:54:08.463948 [debug] [Thread-2 (]: Using snowflake connection "model.dbt_git_repo.my_first_model"
+[0m08:54:08.464501 [debug] [Thread-2 (]: On model.dbt_git_repo.my_first_model: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "node_id": "model.dbt_git_repo.my_first_model"} */
+create or replace   view DBT_DB.DBT_SCH.my_first_model
+  
+   as (
+    SELECT
+    ID
+FROM DBT_DB.DBT_SCH.test_tbl
+  );
+[0m08:54:08.465011 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m08:54:08.841152 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.376 seconds
+[0m08:54:08.869759 [info ] [Thread-2 (]: 1 of 1 OK created sql view model DBT_SCH.my_first_model ........................ [[32mSUCCESS 1[0m in 0.45s]
+[0m08:54:08.870577 [debug] [Thread-2 (]: Finished running node model.dbt_git_repo.my_first_model
+[0m08:54:08.873023 [debug] [Dummy-1   ]: Connection 'master' was properly closed.
+[0m08:54:08.873549 [debug] [Dummy-1   ]: Connection 'list_DBT_DB' was properly closed.
+[0m08:54:08.873972 [debug] [Dummy-1   ]: Connection 'model.dbt_git_repo.my_first_model' was properly closed.
+[0m08:54:08.874436 [info ] [Dummy-1   ]: 
+[0m08:54:08.874913 [info ] [Dummy-1   ]: Finished running 1 view model in 0 hours 0 minutes and 1.21 seconds (1.21s).
+[0m08:54:08.875758 [debug] [Dummy-1   ]: Command end result
+[0m08:54:08.898165 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m08:54:08.900951 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m08:54:08.907699 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m08:54:08.908324 [info ] [Dummy-1   ]: 
+[0m08:54:08.909005 [info ] [Dummy-1   ]: [32mCompleted successfully[0m
+[0m08:54:08.909503 [info ] [Dummy-1   ]: 
+[0m08:54:08.910004 [info ] [Dummy-1   ]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+[0m08:54:08.911738 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 2.4176486, "process_in_blocks": "0", "process_kernel_time": 0.85, "process_mem_max_rss": "453428", "process_out_blocks": "0", "process_user_time": 4.07}
+[0m08:54:08.912376 [debug] [Dummy-1   ]: Command `cli run` succeeded at 08:54:08.912124 after 2.42 seconds
+[0m08:54:08.912919 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 08:54:45.652460 | e94179a0-d62e-4f7c-95d9-e162abeeaee0 ==============================
+[0m08:54:45.652460 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m08:54:45.653464 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/tmp/dbt/', 'debug': 'False', 'warn_error': 'None', 'log_path': '/tmp/dbt/logs', 'fail_fast': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'False', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'introspect': 'True', 'invocation_command': 'dbt ', 'static_parser': 'True', 'target_path': '/tmp/dbt/target/', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'False'}
+[0m08:54:45.942270 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m08:54:46.362615 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m08:54:46.532547 [debug] [Dummy-1   ]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m08:54:46.533170 [debug] [Dummy-1   ]: Partial parsing enabled, no changes found, skipping parsing
+[0m08:54:46.711186 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m08:54:46.713270 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m08:54:46.754073 [info ] [Dummy-1   ]: Found 1 model, 1 source, 474 macros
+[0m08:54:46.756020 [info ] [Dummy-1   ]: 
+[0m08:54:46.756577 [info ] [Dummy-1   ]: Concurrency: 4 threads (target='dev')
+[0m08:54:46.757026 [info ] [Dummy-1   ]: 
+[0m08:54:46.757779 [debug] [Dummy-1   ]: Acquiring new snowflake connection 'master'
+[0m08:54:46.759482 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DBT_DB'
+[0m08:54:46.841837 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB"
+[0m08:54:46.842452 [debug] [ThreadPool]: On list_DBT_DB: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "connection_name": "list_DBT_DB"} */
+show terse schemas in database DBT_DB
+    limit 10000
+[0m08:54:46.842968 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m08:54:47.095695 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.253 seconds
+[0m08:54:47.099336 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DBT_DB_DBT_SCH'
+[0m08:54:47.112568 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_DBT_SCH"
+[0m08:54:47.113145 [debug] [ThreadPool]: On list_DBT_DB_DBT_SCH: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "connection_name": "list_DBT_DB_DBT_SCH"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m08:54:47.113614 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m08:54:47.361636 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.248 seconds
+[0m08:54:47.366220 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_DBT_SCH"
+[0m08:54:47.366751 [debug] [ThreadPool]: On list_DBT_DB_DBT_SCH: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "connection_name": "list_DBT_DB_DBT_SCH"} */
+show objects in DBT_DB.DBT_SCH
+    limit 10000
+    
+;
+[0m08:54:47.417921 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 0.051 seconds
+[0m08:54:47.420188 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_DBT_SCH"
+[0m08:54:47.420730 [debug] [ThreadPool]: On list_DBT_DB_DBT_SCH: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "connection_name": "list_DBT_DB_DBT_SCH"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m08:54:47.459360 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.038 seconds
+[0m08:54:47.469098 [debug] [Thread-2 (]: Began running node model.dbt_git_repo.my_first_model
+[0m08:54:47.469944 [info ] [Thread-2 (]: 1 of 1 START sql view model DBT_SCH.my_first_model ............................. [RUN]
+[0m08:54:47.470659 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_DBT_DB_DBT_SCH, now model.dbt_git_repo.my_first_model)
+[0m08:54:47.471130 [debug] [Thread-2 (]: Began compiling node model.dbt_git_repo.my_first_model
+[0m08:54:47.479938 [debug] [Thread-2 (]: Writing injected SQL for node "model.dbt_git_repo.my_first_model"
+[0m08:54:47.480763 [debug] [Thread-2 (]: Began executing node model.dbt_git_repo.my_first_model
+[0m08:54:47.520487 [debug] [Thread-2 (]: Writing runtime sql for node "model.dbt_git_repo.my_first_model"
+[0m08:54:47.521663 [debug] [Thread-2 (]: Using snowflake connection "model.dbt_git_repo.my_first_model"
+[0m08:54:47.522236 [debug] [Thread-2 (]: On model.dbt_git_repo.my_first_model: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "node_id": "model.dbt_git_repo.my_first_model"} */
+create or replace   view DBT_DB.DBT_SCH.my_first_model
+  
+   as (
+    SELECT
+    ID
+FROM DBT_DB.DBT_SCH.test_tbl
+  );
+[0m08:54:47.522774 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m08:54:47.849206 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.326 seconds
+[0m08:54:47.879289 [info ] [Thread-2 (]: 1 of 1 OK created sql view model DBT_SCH.my_first_model ........................ [[32mSUCCESS 1[0m in 0.41s]
+[0m08:54:47.880110 [debug] [Thread-2 (]: Finished running node model.dbt_git_repo.my_first_model
+[0m08:54:47.882578 [debug] [Dummy-1   ]: Connection 'master' was properly closed.
+[0m08:54:47.883078 [debug] [Dummy-1   ]: Connection 'list_DBT_DB' was properly closed.
+[0m08:54:47.883493 [debug] [Dummy-1   ]: Connection 'model.dbt_git_repo.my_first_model' was properly closed.
+[0m08:54:47.883931 [info ] [Dummy-1   ]: 
+[0m08:54:47.884407 [info ] [Dummy-1   ]: Finished running 1 view model in 0 hours 0 minutes and 1.13 seconds (1.13s).
+[0m08:54:47.885240 [debug] [Dummy-1   ]: Command end result
+[0m08:54:47.907054 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m08:54:47.908959 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m08:54:47.914856 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m08:54:47.915321 [info ] [Dummy-1   ]: 
+[0m08:54:47.915947 [info ] [Dummy-1   ]: [32mCompleted successfully[0m
+[0m08:54:47.916429 [info ] [Dummy-1   ]: 
+[0m08:54:47.916939 [info ] [Dummy-1   ]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+[0m08:54:47.918686 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 2.3434346, "process_in_blocks": "0", "process_kernel_time": 0.91, "process_mem_max_rss": "455004", "process_out_blocks": "0", "process_user_time": 3.95}
+[0m08:54:47.919312 [debug] [Dummy-1   ]: Command `cli run` succeeded at 08:54:47.919050 after 2.34 seconds
+[0m08:54:47.919819 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 22:26:27.108147 | 87f8e40e-aacf-47ee-a701-feac45d79763 ==============================
+[0m22:26:27.108147 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m22:26:27.109019 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/tmp/dbt/', 'version_check': 'True', 'fail_fast': 'False', 'log_path': '/tmp/dbt/logs', 'warn_error': 'None', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'False', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'log_format': 'default', 'invocation_command': 'dbt ', 'target_path': '/tmp/dbt/target/', 'static_parser': 'True', 'send_anonymous_usage_stats': 'False'}
+[0m22:26:27.385331 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m22:26:27.799604 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m22:26:27.969610 [debug] [Dummy-1   ]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m22:26:27.970191 [debug] [Dummy-1   ]: Partial parsing enabled, no changes found, skipping parsing
+[0m22:26:28.138823 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m22:26:28.140757 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m22:26:28.179534 [info ] [Dummy-1   ]: Found 1 model, 1 source, 474 macros
+[0m22:26:28.181376 [info ] [Dummy-1   ]: 
+[0m22:26:28.181914 [info ] [Dummy-1   ]: Concurrency: 4 threads (target='dev')
+[0m22:26:28.182350 [info ] [Dummy-1   ]: 
+[0m22:26:28.183060 [debug] [Dummy-1   ]: Acquiring new snowflake connection 'master'
+[0m22:26:28.184605 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DBT_DB'
+[0m22:26:28.267526 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB"
+[0m22:26:28.268185 [debug] [ThreadPool]: On list_DBT_DB: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "connection_name": "list_DBT_DB"} */
+show terse schemas in database DBT_DB
+    limit 10000
+[0m22:26:28.268642 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m22:26:28.561903 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.293 seconds
+[0m22:26:28.565459 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DBT_DB_DBT_SCH'
+[0m22:26:28.578468 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_DBT_SCH"
+[0m22:26:28.579075 [debug] [ThreadPool]: On list_DBT_DB_DBT_SCH: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "connection_name": "list_DBT_DB_DBT_SCH"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m22:26:28.579531 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m22:26:28.880295 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.301 seconds
+[0m22:26:28.884941 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_DBT_SCH"
+[0m22:26:28.885512 [debug] [ThreadPool]: On list_DBT_DB_DBT_SCH: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "connection_name": "list_DBT_DB_DBT_SCH"} */
+show objects in DBT_DB.DBT_SCH
+    limit 10000
+    
+;
+[0m22:26:28.955948 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 0.070 seconds
+[0m22:26:28.958192 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_DBT_SCH"
+[0m22:26:28.958755 [debug] [ThreadPool]: On list_DBT_DB_DBT_SCH: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "connection_name": "list_DBT_DB_DBT_SCH"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m22:26:29.006682 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.047 seconds
+[0m22:26:29.015942 [debug] [Thread-2 (]: Began running node model.dbt_git_repo.my_first_model
+[0m22:26:29.016762 [info ] [Thread-2 (]: 1 of 1 START sql view model DBT_SCH.my_first_model ............................. [RUN]
+[0m22:26:29.017446 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_DBT_DB_DBT_SCH, now model.dbt_git_repo.my_first_model)
+[0m22:26:29.017932 [debug] [Thread-2 (]: Began compiling node model.dbt_git_repo.my_first_model
+[0m22:26:29.026758 [debug] [Thread-2 (]: Writing injected SQL for node "model.dbt_git_repo.my_first_model"
+[0m22:26:29.027550 [debug] [Thread-2 (]: Began executing node model.dbt_git_repo.my_first_model
+[0m22:26:29.065514 [debug] [Thread-2 (]: Writing runtime sql for node "model.dbt_git_repo.my_first_model"
+[0m22:26:29.066647 [debug] [Thread-2 (]: Using snowflake connection "model.dbt_git_repo.my_first_model"
+[0m22:26:29.067183 [debug] [Thread-2 (]: On model.dbt_git_repo.my_first_model: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "node_id": "model.dbt_git_repo.my_first_model"} */
+create or replace   view DBT_DB.DBT_SCH.my_first_model
+  
+   as (
+    SELECT
+    ID
+FROM DBT_DB.DBT_SCH.test_tbl
+  );
+[0m22:26:29.067663 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m22:26:29.406124 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.338 seconds
+[0m22:26:29.436052 [info ] [Thread-2 (]: 1 of 1 OK created sql view model DBT_SCH.my_first_model ........................ [[32mSUCCESS 1[0m in 0.42s]
+[0m22:26:29.436888 [debug] [Thread-2 (]: Finished running node model.dbt_git_repo.my_first_model
+[0m22:26:29.439596 [debug] [Dummy-1   ]: Connection 'master' was properly closed.
+[0m22:26:29.440154 [debug] [Dummy-1   ]: Connection 'list_DBT_DB' was properly closed.
+[0m22:26:29.440609 [debug] [Dummy-1   ]: Connection 'model.dbt_git_repo.my_first_model' was properly closed.
+[0m22:26:29.441073 [info ] [Dummy-1   ]: 
+[0m22:26:29.441556 [info ] [Dummy-1   ]: Finished running 1 view model in 0 hours 0 minutes and 1.26 seconds (1.26s).
+[0m22:26:29.442332 [debug] [Dummy-1   ]: Command end result
+[0m22:26:29.464071 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m22:26:29.465898 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m22:26:29.472102 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m22:26:29.472577 [info ] [Dummy-1   ]: 
+[0m22:26:29.473176 [info ] [Dummy-1   ]: [32mCompleted successfully[0m
+[0m22:26:29.473682 [info ] [Dummy-1   ]: 
+[0m22:26:29.474152 [info ] [Dummy-1   ]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+[0m22:26:29.475851 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 2.4414334, "process_in_blocks": "0", "process_kernel_time": 0.8, "process_mem_max_rss": "443460", "process_out_blocks": "0", "process_user_time": 3.93}
+[0m22:26:29.476460 [debug] [Dummy-1   ]: Command `cli run` succeeded at 22:26:29.476214 after 2.44 seconds
+[0m22:26:29.476958 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 23:01:53.820426 | 1b742e2b-8d9e-4185-9ded-4f10bcc7fb07 ==============================
+[0m23:01:53.820426 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m23:01:53.821355 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'profiles_dir': '/tmp/dbt/', 'log_path': '/tmp/dbt/logs', 'fail_fast': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'False', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt ', 'log_format': 'default', 'introspect': 'True', 'target_path': '/tmp/dbt/target/', 'static_parser': 'True', 'send_anonymous_usage_stats': 'False'}
+[0m23:01:54.101362 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m23:01:54.518346 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m23:01:54.689393 [debug] [Dummy-1   ]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m23:01:54.690038 [debug] [Dummy-1   ]: Partial parsing enabled, no changes found, skipping parsing
+[0m23:01:54.866710 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m23:01:54.868882 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m23:01:54.910573 [info ] [Dummy-1   ]: Found 1 model, 1 source, 474 macros
+[0m23:01:54.912588 [info ] [Dummy-1   ]: 
+[0m23:01:54.913154 [info ] [Dummy-1   ]: Concurrency: 4 threads (target='dev')
+[0m23:01:54.913621 [info ] [Dummy-1   ]: 
+[0m23:01:54.914436 [debug] [Dummy-1   ]: Acquiring new snowflake connection 'master'
+[0m23:01:54.916029 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DBT_DB'
+[0m23:01:55.000511 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB"
+[0m23:01:55.001156 [debug] [ThreadPool]: On list_DBT_DB: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "connection_name": "list_DBT_DB"} */
+show terse schemas in database DBT_DB
+    limit 10000
+[0m23:01:55.001634 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:01:55.594628 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.593 seconds
+[0m23:01:55.598306 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DBT_DB_DBT_SCH'
+[0m23:01:55.611369 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_DBT_SCH"
+[0m23:01:55.611954 [debug] [ThreadPool]: On list_DBT_DB_DBT_SCH: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "connection_name": "list_DBT_DB_DBT_SCH"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m23:01:55.612433 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:01:56.152417 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.540 seconds
+[0m23:01:56.157090 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_DBT_SCH"
+[0m23:01:56.157665 [debug] [ThreadPool]: On list_DBT_DB_DBT_SCH: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "connection_name": "list_DBT_DB_DBT_SCH"} */
+show objects in DBT_DB.DBT_SCH
+    limit 10000
+    
+;
+[0m23:01:56.234549 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 0.076 seconds
+[0m23:01:56.236762 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_DBT_SCH"
+[0m23:01:56.237342 [debug] [ThreadPool]: On list_DBT_DB_DBT_SCH: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "connection_name": "list_DBT_DB_DBT_SCH"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m23:01:56.299421 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.061 seconds
+[0m23:01:56.308792 [debug] [Thread-2 (]: Began running node model.dbt_git_repo.my_first_model
+[0m23:01:56.309676 [info ] [Thread-2 (]: 1 of 1 START sql view model DBT_SCH.my_first_model ............................. [RUN]
+[0m23:01:56.310395 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_DBT_DB_DBT_SCH, now model.dbt_git_repo.my_first_model)
+[0m23:01:56.310915 [debug] [Thread-2 (]: Began compiling node model.dbt_git_repo.my_first_model
+[0m23:01:56.319886 [debug] [Thread-2 (]: Writing injected SQL for node "model.dbt_git_repo.my_first_model"
+[0m23:01:56.320699 [debug] [Thread-2 (]: Began executing node model.dbt_git_repo.my_first_model
+[0m23:01:56.360305 [debug] [Thread-2 (]: Writing runtime sql for node "model.dbt_git_repo.my_first_model"
+[0m23:01:56.361516 [debug] [Thread-2 (]: Using snowflake connection "model.dbt_git_repo.my_first_model"
+[0m23:01:56.362055 [debug] [Thread-2 (]: On model.dbt_git_repo.my_first_model: /* {"app": "dbt", "dbt_version": "1.9.4", "profile_name": "default", "target_name": "dev", "node_id": "model.dbt_git_repo.my_first_model"} */
+create or replace   view DBT_DB.DBT_SCH.my_first_model
+  
+   as (
+    SELECT
+    ID
+FROM DBT_DB.DBT_SCH.test_tbl
+  );
+[0m23:01:56.362542 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m23:01:56.801720 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.439 seconds
+[0m23:01:56.832769 [info ] [Thread-2 (]: 1 of 1 OK created sql view model DBT_SCH.my_first_model ........................ [[32mSUCCESS 1[0m in 0.52s]
+[0m23:01:56.833627 [debug] [Thread-2 (]: Finished running node model.dbt_git_repo.my_first_model
+[0m23:01:56.836038 [debug] [Dummy-1   ]: Connection 'master' was properly closed.
+[0m23:01:56.836534 [debug] [Dummy-1   ]: Connection 'list_DBT_DB' was properly closed.
+[0m23:01:56.836941 [debug] [Dummy-1   ]: Connection 'model.dbt_git_repo.my_first_model' was properly closed.
+[0m23:01:56.837402 [info ] [Dummy-1   ]: 
+[0m23:01:56.837871 [info ] [Dummy-1   ]: Finished running 1 view model in 0 hours 0 minutes and 1.92 seconds (1.92s).
+[0m23:01:56.838748 [debug] [Dummy-1   ]: Command end result
+[0m23:01:56.860949 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m23:01:56.862905 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m23:01:56.869138 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m23:01:56.869647 [info ] [Dummy-1   ]: 
+[0m23:01:56.870277 [info ] [Dummy-1   ]: [32mCompleted successfully[0m
+[0m23:01:56.870744 [info ] [Dummy-1   ]: 
+[0m23:01:56.871282 [info ] [Dummy-1   ]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+[0m23:01:56.872965 [debug] [Dummy-1   ]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 3.1274812, "process_in_blocks": "0", "process_kernel_time": 0.71, "process_mem_max_rss": "447308", "process_out_blocks": "0", "process_user_time": 3.96}
+[0m23:01:56.873611 [debug] [Dummy-1   ]: Command `cli run` succeeded at 23:01:56.873359 after 3.13 seconds
+[0m23:01:56.874118 [debug] [Dummy-1   ]: Flushing usage events

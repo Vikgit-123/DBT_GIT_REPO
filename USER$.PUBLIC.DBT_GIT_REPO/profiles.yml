@@ -1,0 +1,12 @@
+default:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: "uepeiyk-ht01442"
+      user: "VIK1212"
+      role: ACCOUNTADMIN
+      database: DBT_DB
+      warehouse: COMPUTE_WH
+      schema: DBT_SCH
+      threads: 4
